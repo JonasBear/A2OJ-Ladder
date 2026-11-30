@@ -62,7 +62,7 @@
 |<ul><li>- [ ] Done</li></ul>|55|[The Child and Toy](http://codeforces.com/problemset/problem/437/C)|Codeforces|3|
 |<ul><li>- [ ] Done</li></ul>|56|[Sail](http://codeforces.com/problemset/problem/298/B)|Codeforces|3|
 |<ul><li>- [ ] Done</li></ul>|57|[Find Marble](http://codeforces.com/problemset/problem/285/B)|Codeforces|3|
-|<ul><li>- [ ] Done</li></ul>|58|[Free Cash](http://codeforces.com/problemset/problem/237/A)|Codeforces|3|
+|<ul><li>- [x] Done</li></ul>|58|[Free Cash](http://codeforces.com/problemset/problem/237/A)|Codeforces|3|
 |<ul><li>- [ ] Done</li></ul>|59|[Roma and Changing Signs](http://codeforces.com/problemset/problem/262/B)|Codeforces|3|
 |<ul><li>- [ ] Done</li></ul>|60|[Dreamoon and WiFi](http://codeforces.com/problemset/problem/476/B)|Codeforces|3|
 |<ul><li>- [ ] Done</li></ul>|61|[Dima and Staircase](http://codeforces.com/problemset/problem/272/C)|Codeforces|3|
